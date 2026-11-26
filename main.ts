@@ -9,7 +9,7 @@ const MAX_CHARS = 220;
 
 // Validate the pitch against the kit gate: 1-220 characters, one single
 // line, and not only whitespace. Throws with a specific reason on failure.
-function validateEntry(text: string): void {
+function validateEntry(text) {
   if (text.length === 0 || text.trim().length === 0) {
     throw new Error("entry.txt is empty");
   }
