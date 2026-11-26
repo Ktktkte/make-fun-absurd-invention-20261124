@@ -1,6 +1,6 @@
 # BRIEF — One-Sentence Absurd Invention Pitch (v2)
 
-## The v2 line (157 chars, one sentence, ≤ 220 cap)
+## The v2 line (155 chars, one sentence, ≤ 220 cap)
 
 > The Snitch Chair: it files a formal complaint with HR — which is you — every time you slouch, then leans back and waits for the apology it knows is coming.
 
@@ -39,7 +39,7 @@ ridiculous invention that fixes a tiny annoyance; humour from the invention
 itself; a clever, silly-yet-plausible fix; originality; tightness. This entry
 hits all five: it is exactly one sentence, the humour lives in the chair's
 own behaviour, the fix is absurd but follows its own logic, the premise is
-fresh, and at 157 characters it is compact enough that the tie-break on
+fresh, and at 155 characters it is compact enough that the tie-break on
 smaller text also favours it.
 
 ## Program
